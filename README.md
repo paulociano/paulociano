@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/profile-banner.png.png" width="100%" alt="Paulo Graciano — Tecnologia, IA, Negócios e Finanças" />
-
 <br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-paulociano-181717?style=for-the-badge&logo=github)](https://github.com/paulociano)
